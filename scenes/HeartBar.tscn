@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://ddtks1qehljv0"]
+
+[ext_resource type="Script" uid="uid://m4dhjq412o4b" path="res://scripts/ui/heart_bar.gd" id="1_ykt7b"]
+[ext_resource type="PackedScene" uid="uid://bqk5sxx6q6slv" path="res://scenes/single_heart.tscn" id="3_has8j"]
+
+[node name="HBoxContainer" type="HBoxContainer" unique_id=82992650]
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_constants/separation = 3
+script = ExtResource("1_ykt7b")
+
+[node name="heart" parent="." unique_id=126538605 instance=ExtResource("3_has8j")]
+layout_mode = 2
+
+[node name="heart2" parent="." unique_id=156572173 instance=ExtResource("3_has8j")]
+layout_mode = 2
+
+[node name="heart3" parent="." unique_id=334481196 instance=ExtResource("3_has8j")]
+layout_mode = 2
+
+[node name="heart4" parent="." unique_id=1523619514 instance=ExtResource("3_has8j")]
+layout_mode = 2
+
+[node name="heart5" parent="." unique_id=1257050044 instance=ExtResource("3_has8j")]
+layout_mode = 2
+
+[node name="heart6" parent="." unique_id=1566066231 instance=ExtResource("3_has8j")]
+layout_mode = 2
+
+[node name="heart7" parent="." unique_id=480504728 instance=ExtResource("3_has8j")]
+layout_mode = 2
+
+[node name="heart8" parent="." unique_id=543483471 instance=ExtResource("3_has8j")]
+layout_mode = 2
+
+[node name="heart9" parent="." unique_id=238424602 instance=ExtResource("3_has8j")]
+layout_mode = 2
+
+[node name="heart10" parent="." unique_id=1727532541 instance=ExtResource("3_has8j")]
+layout_mode = 2

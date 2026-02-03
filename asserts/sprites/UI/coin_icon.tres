@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://cag2aov413564"]
+
+[ext_resource type="Texture2D" uid="uid://cga17stkuvbdl" path="res://asserts/sprites/coin.png" id="1_d730b"]
+
+[resource]
+atlas = ExtResource("1_d730b")
+region = Rect2(0, 0, 16, 16)

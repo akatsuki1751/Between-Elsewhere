@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bqk5sxx6q6slv"]
+
+[ext_resource type="Texture2D" uid="uid://x23f0jjn3ho8" path="res://asserts/sprites/UI/heart.png" id="1_a2sgg"]
+
+[node name="heart" type="TextureRect" unique_id=126538605]
+custom_minimum_size = Vector2(55, 55)
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_a2sgg")

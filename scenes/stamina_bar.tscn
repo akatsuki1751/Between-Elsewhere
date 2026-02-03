@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://kjvf1qkj5qt"]
+
+[ext_resource type="Texture2D" uid="uid://br8yqpp7cxuvh" path="res://asserts/sprites/UI/progressbarUnder.png" id="1_4t3n2"]
+[ext_resource type="Texture2D" uid="uid://dufcbho1108cy" path="res://asserts/sprites/UI/healthbarProgress.png" id="2_sbqyx"]
+[ext_resource type="Script" uid="uid://bnfwig0fdtfd1" path="res://scripts/ui/stamina_bar.gd" id="3_sbqyx"]
+
+[node name="StaminaBar" type="TextureProgressBar" unique_id=548769216]
+offset_right = 64.0
+offset_bottom = 10.0
+scale = Vector2(3.6181679, 1.267812)
+texture_under = ExtResource("1_4t3n2")
+texture_progress = ExtResource("2_sbqyx")
+script = ExtResource("3_sbqyx")

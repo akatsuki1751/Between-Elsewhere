@@ -1,0 +1,14 @@
+Node
+TextureProgressBar
+ProgressBar
+CollisionShape2D
+Area2D
+Node2D
+TextureRect
+HBoxContainer
+Label
+Control
+VBoxContainer
+CharacterBody2D
+AudioStreamPlayer2D
+CanvasLayer

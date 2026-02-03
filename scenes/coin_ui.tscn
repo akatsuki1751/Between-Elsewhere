@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://p8hr1ywfiwba"]
+
+[ext_resource type="Texture2D" uid="uid://cag2aov413564" path="res://asserts/sprites/UI/coin_icon.tres" id="1_b4hek"]
+[ext_resource type="Script" uid="uid://dpvpcwsjbdkf0" path="res://scripts/ui/coin_ui.gd" id="1_o2i7f"]
+[ext_resource type="FontFile" uid="uid://bxwk1kqla045l" path="res://asserts/fonts/PixelOperator8-Bold.ttf" id="2_o2i7f"]
+
+[node name="Coin_UI" type="HBoxContainer" unique_id=961839532]
+offset_right = 303.0
+offset_bottom = 136.0
+scale = Vector2(1.0328238, 0.51014555)
+script = ExtResource("1_o2i7f")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1610167289]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("1_b4hek")
+expand_mode = 1
+stretch_mode = 1
+
+[node name="Label" type="Label" parent="." unique_id=782059937]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 0.91764706)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.56078434)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 4
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_o2i7f")
+theme_override_font_sizes/font_size = 50
+text = "0"
